@@ -3,5 +3,5 @@ def czy_palindrom(tekst):
     return oczyszczony == oczyszczony[::-1]
 
 
-print(czy_palindrom("Kobyła ma mały bok"))   # True
-print(czy_palindrom("kajak"))               # False
+print(czy_palindrom("Kobyła ma mały bok"))   
+print(czy_palindrom("kajak"))               
